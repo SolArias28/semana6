@@ -1,0 +1,2 @@
+{"mensaje":"Incidencia registrada","tipo":"Iluminación pública","descripcion":"La comunidad reporta que una lámpara del parque no funciona desde hace varios días."}
+{"mensaje":"Incidencia registrada","tipo":"Recolección de basura","descripcion":"El camión de la basura no pasó el día de hoy y los contenedores del barrio están desbordados."}

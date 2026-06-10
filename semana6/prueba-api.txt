@@ -1,0 +1,3 @@
+{"estado":"Datos recibidos","nombre":"Sol Arias","mensaje":"¡Por fin funcionó!"}
+{"estado":"Datos recibidos","nombre":"Maria","mensaje":"Hola comunidad"}
+detalla la respuesta del servidor ante las peticiones enviadas a la ruta de registro. Al realizar solicitudes de tipo POST hacia la ruta incluyendo un cuerpo JSON con las propiedades de nombre y mensaje, el backend procesa la información y retorna una confirmación, como se observa  al enviar los datos de "Sol Arias" y "Maria", el servidor responde devolviendo un objeto JSON que valida los datos recibidos y refleja los valores enviados en cada parámetro. Esto comprueba que el Express está analizando correctamente los cuerpos de las peticiones 
